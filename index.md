@@ -3,6 +3,8 @@ layout: default
 title: プライバシーポリシー
 ---
 
+[English](/privacy-policy/en/) | 日本語
+
 # プライバシーポリシー
 
 **GitMD**（旧称: GitNote）  
